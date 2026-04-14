@@ -12,6 +12,8 @@ Site simples para uma clínica veterinária fictícia, com páginas de contato, 
 
 ## 📂 Estrutura do projeto
 - `index.html` → Página inicial
+- `sobre-clinica.html` → Sobre a Clinica
+- `horario-atendimento.html` → Horário de Atendimento
 - `contato.html` → Página de contato
 - `resource/` → Imagens e recursos
 - `.gitignore` → Arquivo para ignorar pastas desnecessárias
