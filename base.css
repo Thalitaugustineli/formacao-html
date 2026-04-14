@@ -1,0 +1,221 @@
+html, body {
+    margin: 0;
+    font-family: sans-serif;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: rgb(253, 253, 253);
+}
+.main {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.menu {
+  background-color: #e0f7fa; /* cor suave */
+  padding: 15px;
+  width: 200px; /* largura fixa opcional */
+}
+
+.menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin: 10px 0; /* espaçamento entre itens */
+}
+
+.menu li a.active {
+  color: #ffffff;           /* texto branco */
+  background-color: #00695c; /* fundo verde */
+  padding: 8px;
+  border-radius: 5px;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #00695c;
+  font-weight: bold;
+  font-size: 12px;
+  display: block; /* ocupa toda a linha */
+  transition: color 0.3s;
+}
+
+.menu li a:hover {
+  color: #c40c7d;
+  text-decoration: underline;
+}
+
+.header {
+  width: 100%;
+  height: 150px; /* altura do banner */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #faf9f9; /* cor de fundo suave */
+}
+
+.banner-principal {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* cobre todo o espaço sem distorcer */
+  object-position: center; /* centraliza o foco da imagem */
+  border-radius: 8px; /* opcional: cantos arredondados */
+}
+
+.content {
+  background-color: white;
+  min-height: 200px;
+  padding: 20px 30px;
+  text-align: center;
+}
+
+.content h1 {
+  color: #00695c;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.content p {
+  color: #333;
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto 15px auto;
+}
+
+
+.footer {
+  background-color: rgb(233, 228, 228);
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+}
+
+.content h1 {
+  font-size: 32px;
+  color: #00695c;
+  margin-bottom: 10px;
+}
+
+.content h2 {
+  font-size: 22px;
+  color: #472339;
+  margin-bottom: 20px;
+}
+
+.missao, .diferenciais, .espaco {
+  background-color: #f9f9f9;
+  margin: 25px auto;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 900px;
+  text-align: left;
+}
+
+.missao h3, .diferenciais h3, .espaco h3 {
+  color: #00695c;
+  margin-bottom: 5px;
+}
+
+.diferenciais ul {
+  list-style: none;
+  padding: 0;
+}
+
+.diferenciais li {
+  display: flex;              /* coloca ícone e texto lado a lado */
+  align-items: center;        /* centraliza verticalmente */
+  margin: 10px 0;
+}
+
+.diferenciais li::before {
+  content: "🐾";              /* ícone de patinha */
+  margin-right: 8px;          /* espaço entre ícone e texto */
+  font-size: 18px;            /* tamanho da patinha */
+}
+
+.imagemclinica {
+  width: 100%;
+  height: 200px;       /* altura fixa */
+  object-fit: cover;   /* cobre o espaço sem distorcer */
+  object-position: center;
+}
+.tabela-horarios {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.tabela-horarios th, .tabela-horarios td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: center;
+}
+
+.tabela-horarios th {
+  background-color: #e0f7fa;
+  color: #00695c;
+  font-weight: bold;
+}
+
+.tabela-horarios tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.form-contato {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+.form-contato label {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #00695c;
+}
+
+.form-contato input, 
+.form-contato textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.botoes {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.botoes button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #00695c;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.botoes button:hover {
+  background-color: #e53935; /* vermelho no hover */
+}
+
